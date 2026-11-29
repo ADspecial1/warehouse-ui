@@ -2,10 +2,12 @@ import { Navigate, Route, Routes } from "react-router-dom";
 
 import { RequireAuth, RequireRole } from "./auth/guards";
 import Layout from "./components/Layout";
+import DashboardPage from "./pages/DashboardPage";
 import ForbiddenPage from "./pages/ForbiddenPage";
 import LoginPage from "./pages/LoginPage";
 import MapPage from "./pages/MapPage";
-import { DashboardPage, ShuttlePage, UsersPage } from "./pages/placeholders";
+import ShuttlePage from "./pages/ShuttlePage";
+import UsersPage from "./pages/UsersPage";
 
 export default function App() {
   return (
