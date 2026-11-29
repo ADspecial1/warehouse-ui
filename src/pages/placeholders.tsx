@@ -13,7 +13,6 @@ function Stub({ title, testid }: { title: string; testid: string }) {
   );
 }
 
-export const MapPage = () => <Stub title="Warehouse map" testid="map-page" />;
 export const ShuttlePage = () => <Stub title="Shuttle" testid="shuttle-page" />;
 export const DashboardPage = () => <Stub title="Dashboard" testid="dashboard-page" />;
 export const UsersPage = () => <Stub title="Users" testid="users-page" />;

@@ -4,12 +4,8 @@ import { RequireAuth, RequireRole } from "./auth/guards";
 import Layout from "./components/Layout";
 import ForbiddenPage from "./pages/ForbiddenPage";
 import LoginPage from "./pages/LoginPage";
-import {
-  DashboardPage,
-  MapPage,
-  ShuttlePage,
-  UsersPage,
-} from "./pages/placeholders";
+import MapPage from "./pages/MapPage";
+import { DashboardPage, ShuttlePage, UsersPage } from "./pages/placeholders";
 
 export default function App() {
   return (
