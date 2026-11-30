@@ -6,10 +6,17 @@ shuttle status view, an analytics dashboard for auditors and admins, and user
 administration for admins — all behind token auth with role-aware navigation and
 route guards.
 
-- **API repo:** `../warehouse-api` (Django REST Framework). See its README for
-  endpoints, error codes and how to run the backend.
+- **API repo:** [`../warehouse-api`](../warehouse-api) (Django REST Framework). See its
+  README for endpoints, error codes and how to run the backend.
 - **Hosted UI:** _TODO: Vercel URL_
 - **Hosted API:** _TODO: Render URL_
+
+### Documentation
+
+- [DESIGN.md](./DESIGN.md) — architecture, data model, permissions matrix, workflows,
+  validation/concurrency decisions, trade-offs, deferred work.
+- [TEST_RESULTS.md](./TEST_RESULTS.md) — latest end-to-end run and counts.
+- [AI_USAGE.md](./AI_USAGE.md) — how AI was used on this repo.
 
 ## Runtime
 
