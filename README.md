@@ -8,8 +8,9 @@ route guards.
 
 - **API repo:** [`../warehouse-api`](../warehouse-api) (Django REST Framework). See its
   README for endpoints, error codes and how to run the backend.
-- **Hosted UI:** _TODO: Vercel URL_
-- **Hosted API:** _TODO: Render URL_
+- **Hosted UI:** https://warehouse-ui-8hch.vercel.app
+  (login: https://warehouse-ui-8hch.vercel.app/login)
+- **Hosted API:** https://warehouse-api-gajl.onrender.com
 
 ### Documentation
 
@@ -85,12 +86,16 @@ same database. Latest run: **11 passed, 0 failed, 0 skipped** — see `TEST_RESU
 
 ## Demo accounts
 
-Usernames come from the backend's `EVAL_*` environment variables (e.g. `admin`,
-`auditor`, `technician`). **Passwords are never committed** — they live only in the
-environment locally and in the host's dashboard for the deployed instance.
+Demo usernames: `demo_admin`, `demo_auditor`, `demo_technician`. **Passwords are never
+committed** — they come from the backend's `EVAL_*` env vars, set locally and in the
+host's dashboard for the deployed instance.
 
 ## Known limitations / deferred
 
+- **Render free tier sleeps after idle**, so the first load after a quiet period can
+  take ~50 s while the backend wakes; it's fast afterward.
+- **Linux fresh-clone check not done** — developed/verified on Windows; a clean
+  clone + install + build + e2e on Linux (Codespaces/CI) is still to be run.
 - Token is stored in `localStorage` (readable by injected scripts); a production app
   would prefer an httpOnly cookie. See `DESIGN.md`.
 - The map polls every 4s rather than using websockets; adequate for the 5-second
