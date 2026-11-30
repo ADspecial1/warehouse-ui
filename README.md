@@ -20,14 +20,14 @@ route guards.
 
 ## Runtime
 
-- **Node 20 LTS** (see `.nvmrc` and `engines`).
+- **Node 24 LTS** (see `.nvmrc` and `engines`).
 - Vite 5 + React 18 + TypeScript, MUI, React Router, TanStack Query, Recharts.
 - Playwright for end-to-end tests.
 
 ## Quick start
 
 ```bash
-nvm use                 # Node 20
+nvm use                 # Node 24
 npm install
 cp .env.example .env     # set VITE_API_BASE_URL if the API isn't on 127.0.0.1:8000
 npm start                # vite dev server on 127.0.0.1:5173

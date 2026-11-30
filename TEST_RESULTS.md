@@ -1,10 +1,11 @@
 # End-to-end test results
 
 - **Command:** `npm test` (`playwright test`)
-- **Date:** 2026-11-29
-- **Environment:** Chromium, 1 worker, retries 0. API on `http://127.0.0.1:8000`
-  (SQLite), UI dev server on `http://127.0.0.1:5173`. Credentials supplied via the
-  `EVAL_*` environment variables; database seeded with `python manage.py seed_demo`.
+- **Date:** 2026-12-01
+- **Environment:** Node 24.22.3 (Node 24 LTS); Chromium, 1 worker, retries 0. API on
+  `http://127.0.0.1:8000` (SQLite), UI dev server on `http://127.0.0.1:5173`. Credentials
+  supplied via the `EVAL_*` environment variables; database seeded with
+  `python manage.py seed_demo`.
 
 ## Summary
 
